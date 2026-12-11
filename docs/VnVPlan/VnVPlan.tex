@@ -254,13 +254,19 @@ the contents of the subsections.}
 
 Control: Manual versus Automatic
 					
-Initial State: 
+Initial State: \wss{The state the software is in before the test is run.  This
+  may include the state of the environment, like the state of a database, or the
+  state of a file system.  Maybe the software is in a certain mode, like ``setup
+  mode'' or ``normal operation mode''.  The initial state should be described in
+  enough detail that the test can be repeated.}
 					
-Input: 
+Input: \wss{The inputs to the test.  This could be data, user actions, or any other
+  input to the software.  The inputs should be described in enough detail that
+  the test can be repeated.}
 					
-Output: \wss{The expected result for the given inputs.  Output is not how you
-are going to return the results of the test.  The output is the expected
-result.}
+Output: \wss{The expected result for the given inputs (starting from the Initial
+State).  Output is not how you are going to return the results of the test.  The
+output is the expected result.}
 
 Test Case Derivation: \wss{Justify the expected value given in the Output field}
 					
