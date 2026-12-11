@@ -107,7 +107,16 @@ jobs:
           # with "Font rm-lmr7 at 600 not found".
           sudo updmap-sys >/dev/null
 
+          # Cached packages also omit the postinst-generated BibTeX link and
+          # pdflatex format. Generate the format before pandoc sets TEXMFOUTPUT
+          # to its temporary directory, where mktexfmt cannot find its output.
+          if ! command -v bibtex >/dev/null; then
+            sudo update-alternatives --install /usr/bin/bibtex bibtex /usr/bin/bibtex.original 30
+          fi
+          sudo fmtutil-sys --byfmt pdflatex
+
           pdflatex --version | head -1
+          bibtex --version | head -1
           pandoc --version | head -1
           kpsewhich article.cls
           kpsewhich amsmath.sty
