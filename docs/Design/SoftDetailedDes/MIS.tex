@@ -193,18 +193,29 @@ The following table is taken directly from the Module Guide document for this pr
 \wss{Not all modules will have state variables.  State variables give the module
   a memory.}
 
+\wss{The state variables are useful for revision -1.}
+
 \subsubsection{Environment Variables}
 
 \wss{This section is not necessary for all modules.  Its purpose is to capture
   when the module has external interaction with the environment, such as for a
   device driver, screen interface, keyboard, file, etc.}
+  
+\wss{The environment variables are useful for revision -1.}
 
 \subsubsection{Assumptions}
 
 \wss{Try to minimize assumptions and anticipate programmer errors via
   exceptions, but for practical purposes assumptions are sometimes appropriate.}
 
+\wss{The assumptions are useful for revision -1.}
+
+\wss{For design documentation revision -1, the access routine semantics should be left out.  The state variables and environment variables are useful for revision -1.}
+
+
 \subsubsection{Access Routine Semantics}
+
+\wss{For design documentation revision -1, the access routine semantics should be left out.}
 
 \noindent \wss{accessProg}():
 \begin{itemize}
@@ -226,6 +237,8 @@ The following table is taken directly from the Module Guide document for this pr
   They are not necessarily something that is going to be implemented
   explicitly.  Even if they are implemented, they are not exported; they only
   have local scope.}
+
+\wss{Local functions should be left out for design documentation revision -1.}
 
 \newpage
 
